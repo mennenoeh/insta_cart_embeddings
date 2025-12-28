@@ -214,3 +214,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# data/artifacts
+*.parquet
+*.pt
+*.pkl
+*.npz
+*.bin
+*.npy
+*.faiss
+
